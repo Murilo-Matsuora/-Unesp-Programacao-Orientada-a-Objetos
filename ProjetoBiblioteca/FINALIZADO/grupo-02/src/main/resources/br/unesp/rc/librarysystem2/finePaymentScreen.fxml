@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.text.TextFlow?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.unesp.rc.librarysystem2.controller.FinePaymentScreenController">
+   <children>
+      <ComboBox fx:id="cbOverdueLoans" layoutX="90.0" layoutY="173.0" onShown="#loadOverdueLoans" prefHeight="26.0" prefWidth="420.0" promptText="Overdue Unpaid fines" />
+      <Button layoutX="230.0" layoutY="326.0" mnemonicParsing="false" onAction="#onPayButtonClicked" prefHeight="60.0" prefWidth="140.0" text="Pay" />
+      <TextFlow layoutX="95.0" layoutY="22.0" prefHeight="126.0" prefWidth="410.0" textAlignment="CENTER">
+         <children>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Pay Overdue Fine">
+               <font>
+                  <Font name="Microsoft YaHei Light" size="47.0" />
+               </font>
+            </Text>
+         </children>
+      </TextFlow>
+      <Text layoutX="90.0" layoutY="167.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Please select an unpaid fine." wrappingWidth="243.7366943359375">
+         <font>
+            <Font name="Microsoft YaHei Light" size="14.0" />
+         </font>
+      </Text>
+      <Button layoutX="534.0" layoutY="361.0" mnemonicParsing="false" onAction="#closeFinePaymentWindow" text="Close" />
+   </children>
+</AnchorPane>

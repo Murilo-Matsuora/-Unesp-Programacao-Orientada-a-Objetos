@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.text.TextFlow?>
+
+<SplitPane dividerPositions="0.5" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.unesp.rc.librarysystem2.controller.NotificationScreenController">
+   <items>
+    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+         <children>
+            <ComboBox fx:id="cbClients" layoutX="20.0" layoutY="172.0" onShown="#loadClients" prefHeight="26.0" prefWidth="256.0" promptText="Clients" />
+            <TextFlow layoutX="-1.0" layoutY="14.0" prefHeight="146.0" prefWidth="298.0" textAlignment="CENTER">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Please Select a Client">
+                     <font>
+                        <Font name="Microsoft JhengHei Bold" size="28.0" />
+                     </font>
+                  </Text>
+               </children>
+            </TextFlow>
+         </children>
+      </AnchorPane>
+    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+         <children>
+            <Button layoutX="47.0" layoutY="152.0" mnemonicParsing="false" onAction="#sendViaSMS" prefHeight="46.0" prefWidth="202.0" text="Via SMS" />
+            <Button layoutX="47.0" layoutY="228.0" mnemonicParsing="false" onAction="#sendViaEmail" prefHeight="46.0" prefWidth="202.0" text="Via e-mail" />
+            <TextFlow layoutX="-1.0" layoutY="14.0" prefHeight="97.0" prefWidth="298.0" textAlignment="CENTER">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Send notification via:">
+                     <font>
+                        <Font name="Microsoft JhengHei Bold" size="28.0" />
+                     </font>
+                  </Text>
+               </children>
+            </TextFlow>
+            <Button layoutX="238.0" layoutY="358.0" mnemonicParsing="false" onAction="#closeNotificationScreenWindow" text="Close" />
+         </children>
+      </AnchorPane>
+   </items>
+</SplitPane>

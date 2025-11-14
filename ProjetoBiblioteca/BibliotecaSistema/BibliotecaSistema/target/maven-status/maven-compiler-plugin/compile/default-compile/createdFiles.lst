@@ -1,0 +1,12 @@
+br\unesp\rc\bibliotecasistema\modelo\Transaction.class
+br\unesp\rc\bibliotecasistema\modelo\Notification.class
+br\unesp\rc\bibliotecasistema\modelo\Book.class
+br\unesp\rc\bibliotecasistema\modelo\LibraryService.class
+br\unesp\rc\bibliotecasistema\repositorio\TransactionRepository.class
+br\unesp\rc\bibliotecasistema\BibliotecaSistema.class
+br\unesp\rc\bibliotecasistema\repositorio\BookRepository.class
+br\unesp\rc\bibliotecasistema\modelo\Email.class
+br\unesp\rc\bibliotecasistema\modelo\Reservation.class
+br\unesp\rc\bibliotecasistema\modelo\Client.class
+br\unesp\rc\bibliotecasistema\modelo\Loan.class
+br\unesp\rc\bibliotecasistema\modelo\Sms.class

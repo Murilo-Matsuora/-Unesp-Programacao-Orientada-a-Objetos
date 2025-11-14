@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Accordion?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.unesp.rc.librarysystem2.controller.ListOfItemsController">
+   <children>
+      <Accordion prefHeight="400.0" prefWidth="600.0">
+        <panes>
+          <TitledPane fx:id="clientsTitledPane" animated="false" text="Clients">
+               <content>
+                  <ScrollPane prefHeight="400.0" prefWidth="598.0">
+                     <content>
+                        <VBox fx:id="clientsVBox" prefWidth="600.0" />
+                     </content>
+                  </ScrollPane>
+               </content>
+          </TitledPane>
+          <TitledPane fx:id="booksTitledPane" animated="false" text="Books">
+               <content>
+                  <ScrollPane prefHeight="400.0" prefWidth="598.0">
+                     <content>
+                        <VBox fx:id="booksVBox" prefWidth="600.0" />
+                     </content>
+                  </ScrollPane>
+               </content>
+          </TitledPane>
+          <TitledPane fx:id="loansTitledPane" animated="false" text="Loans">
+               <content>
+                  <ScrollPane prefHeight="400.0" prefWidth="598.0">
+                     <content>
+                        <VBox fx:id="loansVBox" prefWidth="600.0" />
+                     </content>
+                  </ScrollPane>
+               </content>
+          </TitledPane>
+            <TitledPane fx:id="reservationsTitledPane" animated="false" text="Reservations">
+               <content>
+                  <ScrollPane prefHeight="409.0" prefWidth="598.0">
+                     <content>
+                        <VBox fx:id="reservationsVBox" prefWidth="600.0" />
+                     </content>
+                  </ScrollPane>
+               </content>
+            </TitledPane>
+        </panes>
+      </Accordion>
+   </children>
+</AnchorPane>

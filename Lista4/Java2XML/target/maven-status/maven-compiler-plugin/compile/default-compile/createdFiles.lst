@@ -1,0 +1,7 @@
+br\unesp\rc\java2xml\serilizador\Serializadora.class
+br\unesp\rc\java2xml\modelo\PhoneNumber.class
+br\unesp\rc\java2xml\serilizador\SerializadorMaker.class
+br\unesp\rc\java2xml\serilizador\SerializadorXML.class
+br\unesp\rc\java2xml\Java2XML.class
+br\unesp\rc\java2xml\serilizador\SerializadorJSON.class
+br\unesp\rc\java2xml\modelo\Person.class
